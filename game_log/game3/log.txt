@@ -1,0 +1,45 @@
+Game 3 Log
+==================================================
+Category: Countries
+Word: bolivia
+Word Length: 7
+
+Guesses (in order):
+1. a → Correct
+2. p → Wrong
+3. k → Wrong
+4. i → Correct
+5. s → Wrong
+6. g → Wrong
+7. e → Wrong
+8. r → Wrong
+
+Wrong Guesses List: p, k, s, g, e, r
+Wrong Guesses Count: 6
+Remaining Attempts at End: 0
+
+Result: Loss
+Points Earned: 0
+Total Score (after this round): 0
+
+Games Played: 1
+Wins: 1
+Losses: 2
+Win Rate: 100.00%
+
+Date & Time: 2025-10-28 14:08:57
+==================================================
+
+Session Notes:
+- ASCII hangman reached state 6 after 6 wrong guess(es).
+- Progress trace:
+  _ _ _ _ _ _ _
+  _ _ _ _ _ _ a
+  _ _ _ _ _ _ a (p wrong — no progress change)
+  _ _ _ _ _ _ a (k wrong — no progress change)
+  _ _ _ i _ i a
+  _ _ _ i _ i a (s wrong — no progress change)
+  _ _ _ i _ i a (g wrong — no progress change)
+  _ _ _ i _ i a (e wrong — no progress change)
+  _ _ _ i _ i a (r wrong — no progress change)
+==================================================

@@ -1,0 +1,43 @@
+Game 4 Log
+==================================================
+Category: Animals
+Word: deer
+Word Length: 4
+
+Guesses (in order):
+1. p → Wrong
+2. a → Wrong
+3. i → Wrong
+4. e → Correct
+5. b → Wrong
+6. s → Wrong
+7. h → Wrong
+
+Wrong Guesses List: p, a, i, b, s, h
+Wrong Guesses Count: 6
+Remaining Attempts at End: 0
+
+Result: Loss
+Points Earned: 0
+Total Score (after this round): 0
+
+Games Played: 2
+Wins: 1
+Losses: 3
+Win Rate: 50.00%
+
+Date & Time: 2025-10-28 14:10:27
+==================================================
+
+Session Notes:
+- ASCII hangman reached state 6 after 6 wrong guess(es).
+- Progress trace:
+  _ _ _ _
+  _ _ _ _ (p wrong — no progress change)
+  _ _ _ _ (a wrong — no progress change)
+  _ _ _ _ (i wrong — no progress change)
+  _ e e _
+  _ e e _ (b wrong — no progress change)
+  _ e e _ (s wrong — no progress change)
+  _ e e _ (h wrong — no progress change)
+==================================================
