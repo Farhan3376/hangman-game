@@ -207,19 +207,3 @@ Average score per game: 50.00
 
 Play again? (yes/no): 
 ```
-
-## Contributing
-
-Feel free to add more words to the category files or create new categories! Just ensure:
-- One word per line
-- Lowercase letters only
-- No special characters
-- Words match their category theme
-
-## License
-
-This is a student project created for educational purposes.
-
-## Author
-
-Created as part of a Python programming assignment focusing on modular code design, file I/O, and game development.
