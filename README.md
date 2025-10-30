@@ -4,7 +4,7 @@ A terminal-based Hangman game written in Python with modular code structure, mul
 
 ## Features
 
-- **Multiple Categories**: Animals, Countries, Programming, Science, or random selection from all words
+- **Multiple Categories**: Animals, Countries, Programming, Science, or any selection from all words
 - **Large Word List**: 1000+ words across all categories
 - **Scoring System**: Earn points based on word length and performance
 - **Statistics Tracking**: Track games played, wins, losses, win rate, and scores across sessions
